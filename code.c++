@@ -223,7 +223,7 @@ int main()
 
         // draw first triangle (moving)
         glUniform2f(cameraLoc, cameraX, cameraY);
-        glDrawElements(GL_TRIANGLES, indices.size(), GL_UNSIGNED_INT, 0);
+        glDrawElements(GL_TRIANGLES, indices.size(), GL_UNSIGNED_INT, 0); // important
 
         glfwSwapBuffers(window);
         glfwPollEvents();
